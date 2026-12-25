@@ -20,8 +20,8 @@
   --night: #170f21;
   --plank: #2b1538;
   --cream: #fff3d6;
-  --sky: #89cefc;
-  --street: #c7bac3;
+  --sky: #8ed1fc;
+  --street: #cfc2cb;
   --yellow: #ffd23c;
   --pink: #ff6d9e;
   --lime: #b9ea2c;
@@ -345,12 +345,12 @@ button {
   max-width: none;
 }
 
-.cloud-a { --x: 670; --y: 36; --w: 370; }
-.cloud-b { --x: 1935; --y: 50; --w: 189; }
-.cleaner-a { --x: 1862; --y: 270; --w: 168; }
-.cleaner-b { --x: 1868; --y: 382; --w: 182; }
-.mop { --x: 1780; --y: 375; --w: 117; }
-.baby { --x: 746; --y: 0; --w: 1144; transform-origin: 1% 95.7%; }
+.cloud-a { --x: 676; --y: 40; --w: 350; }
+.cloud-b { --x: 1938; --y: 52; --w: 172; }
+.cleaner-a { --x: 1768; --y: 262; --w: 154; }
+.cleaner-b { --x: 1770; --y: 370; --w: 176; }
+.mop { --x: 1684; --y: 372; --w: 112; }
+.baby { --x: 738; --y: 0; --w: 1140; transform-origin: 1.1% 96.5%; }
 
 .hero-road {
   position: relative;
@@ -634,6 +634,7 @@ html:not(.js) .verdict {
   grid-template-columns: repeat(12, 1fr);
   column-gap: clamp(16px, 2vw, 40px);
   padding: var(--gap) var(--edge);
+  overflow-x: clip;
   background: var(--teal);
 }
 
@@ -854,6 +855,7 @@ html:not(.js) .verdict {
 .card:nth-child(4) { --step: 3; }
 .card:nth-child(5) { --step: 4; }
 .card:nth-child(6) { --step: 5; }
+.card:nth-child(7) { --step: 6; }
 
 .card summary {
   display: block;
@@ -886,7 +888,7 @@ html:not(.js) .verdict {
   align-items: center;
   width: fit-content;
   height: calc(var(--tab) + 1px);
-  margin: 0 0 -1px calc(var(--step, 0) * 5.4vw);
+  margin: 0 0 -1px calc(var(--step, 0) * 4.5vw);
   padding: 0.12em clamp(16px, 1.8vw, 32px) 0;
   border-radius: var(--round) var(--round) 0 0;
   background: var(--paper);
@@ -959,7 +961,7 @@ html:not(.js) .verdict {
   width: clamp(260px, 36vw, 640px);
 }
 
-.jar {
+.wash {
   display: none;
   position: absolute;
   bottom: 0;
@@ -1170,7 +1172,7 @@ html:not(.js) .verdict {
   transform: rotate(0deg) scale(1.02);
 }
 
-.js .end .jar {
+.js .end .wash {
   display: block;
   transform: translateX(-50%);
   transition: opacity 260ms ease, transform 420ms var(--out);
@@ -1183,7 +1185,7 @@ html:not(.js) .verdict {
   transition: opacity 260ms ease 120ms, transform 620ms var(--expo) 120ms;
 }
 
-.js .end.home .jar {
+.js .end.home .wash {
   opacity: 0;
   transform: translateX(-50%) scale(1.12);
 }
@@ -1416,9 +1418,9 @@ html:not(.js) .verdict {
     display: none;
   }
 
-  .cleaner-a { --x: 715; --y: 668; --w: 237; }
-  .mop { --x: 642; --y: 795; --w: 190; }
-  .baby { --x: 270; --y: 225; --w: 902; transform-origin: 7.4% 98%; }
+  .cleaner-a { --x: 620; --y: 720; --w: 218; }
+  .mop { --x: 564; --y: 846; --w: 174; }
+  .baby { --x: 270; --y: 314; --w: 844; transform-origin: 7.9% 98.7%; }
 
   .hero-road {
     position: static;
@@ -1616,7 +1618,7 @@ html:not(.js) .verdict {
   }
 
   .card-ask {
-    margin-left: calc(var(--step, 0) * 2.6vw);
+    margin-left: calc(var(--step, 0) * 2.1vw);
   }
 
   .page-top {
