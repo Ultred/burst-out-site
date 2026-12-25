@@ -1,0 +1,15 @@
+{
+  "name": "Burst Out!",
+  "short_name": "Burst Out!",
+  "description": "A cartoon launch game for Android in which everybody is a cannon.",
+  "lang": "en-GB",
+  "start_url": "/",
+  "scope": "/",
+  "display": "browser",
+  "background_color": "#89cefc",
+  "theme_color": "#89cefc",
+  "icons": [
+    { "src": "/icons/burst-out-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icons/burst-out-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

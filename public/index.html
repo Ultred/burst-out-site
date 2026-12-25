@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Burst Out! The launch game where everybody is a cannon</title>
+  <meta name="description" content="A cartoon launch game for Android. Fire a hug-hungry little mutant out of one human after another, fifteen kilometres home to his momma. Watch the trailer and try all nine cannons.">
+  <link rel="canonical" href="https://burst-out-site.vercel.app/">
+  <meta name="theme-color" content="#89cefc">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Burst Out!">
+  <meta property="og:title" content="Burst Out! Everybody is a cannon">
+  <meta property="og:description" content="Fire a hug-hungry little mutant out of one human after another, fifteen kilometres home to his momma. Coming to Android first.">
+  <meta property="og:url" content="https://burst-out-site.vercel.app/">
+  <meta property="og:image" content="https://burst-out-site.vercel.app/art/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="A green one-toothed mutant shoots out of a man's mouth towards a wall that is afraid of him. Below them the words Burst Out!">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/icons/burst-out-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="/icons/burst-out-192.png" sizes="192x192" type="image/png">
+  <link rel="apple-touch-icon" href="/icons/burst-out-180.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="preload" href="/fonts/titan-one.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/fredoka.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/site.css">
+  <script src="/js/first.js"></script>
+  <script src="/js/site.js" defer></script>
+  <script src="/js/flight.js" defer></script>
+  <script src="/js/cannon.js" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "VideoGame",
+    "name": "Burst Out!",
+    "description": "A cartoon launch game in which a hug-hungry little mutant is fired out of one human after another, fifteen kilometres home to his momma.",
+    "url": "https://burst-out-site.vercel.app/",
+    "image": "https://burst-out-site.vercel.app/art/share.jpg",
+    "genre": ["Launch game", "Arcade"],
+    "gamePlatform": "Android",
+    "applicationCategory": "Game",
+    "playMode": "SinglePlayer",
+    "author": { "@type": "Organization", "name": "Plume & Throttle", "email": "plumeandthrottle@gmail.com" }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the page</a>
+
+  <header class="bar on-sky">
+    <a class="bar-name" href="#top">Burst Out!</a>
+    <p class="bar-way" aria-hidden="true"><span class="bar-count">15,000</span> m to Momma</p>
+    <nav class="bar-nav" aria-label="On this page">
+      <a href="#trailer">Trailer</a>
+      <a href="#cannons">Cannons</a>
+      <a href="#road">Road</a>
+      <a href="#questions">Questions</a>
+    </nav>
+    <button class="bar-still" type="button"><span class="bar-still-sign" aria-hidden="true"></span><span class="bar-still-word">Pause motion</span></button>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" data-ground="sky">
+      <div class="scene">
+        <div class="scene-in">
+          <picture>
+            <source media="(max-width: 640px)" srcset="/art/tall_963.webp 963w, /art/tall_1926.webp 1926w" sizes="118vw" width="1204" height="1536">
+            <img class="plate" src="/art/wide_1899.webp" srcset="/art/wide_1899.webp 1899w, /art/wide_3798.webp 3798w" sizes="(min-aspect-ratio: 16/11) 180svh, 134vw" width="2374" height="887" alt="" fetchpriority="high">
+          </picture>
+          <img class="part cloud-a drift" src="/art/wide_cloud_a.webp" width="592" height="269" alt="">
+          <img class="part cloud-b drift" src="/art/wide_cloud_b.webp" width="302" height="134" alt="" loading="lazy">
+          <picture>
+            <source media="(max-width: 640px)" srcset="/art/tall_mop.webp" width="304" height="290">
+            <img class="part mop tumble" src="/art/wide_mop.webp" width="187" height="160" alt="">
+          </picture>
+          <picture>
+            <source media="(max-width: 640px)" srcset="/art/tall_cleaner_a.webp" width="379" height="323">
+            <img class="part cleaner-a tumble" src="/art/wide_cleaner_a.webp" width="269" height="195" alt="">
+          </picture>
+          <img class="part cleaner-b tumble" src="/art/wide_cleaner_b.webp" width="291" height="213" alt="" loading="lazy">
+          <picture>
+            <source media="(max-width: 640px)" srcset="/art/tall_baby.webp" width="1443" height="1410">
+            <img class="part baby" src="/art/wide_baby.webp" width="1830" height="816" alt="Gutsy, a green mutant with one tooth, shoots out of Kevin's mouth and across the street. Two cleaners fly out of his way and a wall with a face is afraid of him.">
+          </picture>
+        </div>
+      </div>
+      <div class="hero-road">
+        <h1><img class="logo" src="/art/logo.webp" width="1200" height="785" alt="Burst Out!"> <span class="say">Everybody is a&nbsp;cannon</span></h1>
+        <div class="hero-foot">
+          <p class="lead">A cartoon launch game for Android. Fire a hug-hungry little mutant out of one human after another, fifteen kilometres home to his momma.</p>
+          <div class="hero-do">
+            <a class="button" href="#trailer" data-play>Watch the trailer</a>
+            <a class="link" href="#cannons">Fire him yourself</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="film" id="trailer" data-ground="plum" aria-labelledby="film-title">
+      <div class="film-head">
+        <h2 id="film-title" data-in>Half a minute of&nbsp;bad&nbsp;manners</h2>
+        <p class="lead" data-in>Real play from the game, with the sounds it really makes. Perhaps not during dinner.</p>
+      </div>
+      <div class="film-frame" data-in>
+        <video class="film-video" controls playsinline preload="none" width="1280" height="720" poster="/media/trailer.webp" aria-label="Trailer of Burst Out!, 35 seconds">
+          <source src="/media/trailer.mp4" type="video/mp4">
+          <track kind="captions" src="/media/trailer.vtt" srclang="en" label="English">
+          <a href="/media/trailer.mp4">Download the trailer (9 MB)</a>
+        </video>
+        <button class="button film-play" type="button" data-play>Play the trailer</button>
+      </div>
+    </section>
+
+    <section class="cannons" id="cannons" data-ground="yellow" aria-labelledby="cannons-title">
+      <h2 id="cannons-title" data-in>Nine people. Nine&nbsp;cannons.</h2>
+      <div class="try">
+        <ul class="guns" data-in>
+          <li><button class="gun" type="button" aria-pressed="true" data-gun="kevin"><span class="gun-name">Kevin</span><span class="gun-best"></span><span class="gun-line">The Unpaid Pistol. An intern. Does what he can.</span></button></li>
+          <li><button class="gun" type="button" aria-pressed="false" data-gun="brad"><span class="gun-name">Brad</span><span class="gun-best"></span><span class="gun-line">The Bro-zooka. Punches through the first three enemies.</span></button></li>
+          <li><button class="gun" type="button" aria-pressed="false" data-gun="gert"><span class="gun-name">Granny Gert</span><span class="gun-best"></span><span class="gun-line">Gran's Scattergun. Sprays six sets of false teeth ahead.</span></button></li>
+          <li><button class="gun" type="button" aria-pressed="false" data-gun="hank"><span class="gun-name">Chili Hank</span><span class="gun-best"></span><span class="gun-line">The Chili Launcher. You leave on fire. Touch things.</span></button></li>
+          <li><button class="gun" type="button" aria-pressed="false" data-gun="bella"><span class="gun-name">Bella</span><span class="gun-best"></span><span class="gun-line">The High-C Cannon. Her top note flattens the whole street.</span></button></li>
+          <li><button class="gun" type="button" aria-pressed="false" data-gun="tiny"><span class="gun-name">Tiny</span><span class="gun-best"></span><span class="gun-line">The Tummy Gun. You leave well fed.</span></button></li>
+          <li><button class="gun" type="button" aria-pressed="false" data-gun="cosmo"><span class="gun-name">Cosmo</span><span class="gun-best"></span><span class="gun-line">The Moon Railgun. The fastest burp in space.</span></button></li>
+          <li><button class="gun" type="button" aria-pressed="false" data-gun="skye"><span class="gun-name">Skye</span><span class="gun-best"></span><span class="gun-line">The High Dive. Fast asleep above the clouds. Wake her politely.</span></button></li>
+          <li><button class="gun" type="button" aria-pressed="false" data-gun="moon"><span class="gun-name">The Moon</span><span class="gun-best"></span><span class="gun-line">The Big Sneeze. One sneeze and you leave as a comet.</span></button></li>
+        </ul>
+        <div class="stage" data-in>
+          <canvas class="stage-view" role="img" aria-label="A quiet street. Kevin stands ready, and Gutsy sits beside him."></canvas>
+          <div class="stage-foot">
+            <button class="button hold" type="button">Hold to fill Kevin up</button>
+            <button class="button plain sound" type="button">Turn sound on</button>
+          </div>
+        </div>
+        <p class="verdict lead" role="status">The first wall stands 1,000 m down the road.</p>
+        <noscript><p class="lead">Firing them needs JavaScript. The trailer above works without it.</p></noscript>
+      </div>
+    </section>
+
+    <section class="how" id="how" data-ground="plum" aria-labelledby="how-title">
+      <h2 id="how-title" data-in>How to make a&nbsp;mess</h2>
+      <ol class="fields">
+        <li class="field on-ice" data-ground="ice">
+          <video class="clip" muted playsinline preload="none" width="608" height="760" poster="/media/how_fill.webp" aria-label="Tiny swallows a hot dog that turns out to be Gutsy, and swells up."><source src="/media/how_fill.mp4" type="video/mp4"></video>
+          <div class="field-text"><p class="lead">First you fill somebody up.</p><p>Press and hold. Three heartbeats and they are ripe.</p></div>
+        </li>
+        <li class="field on-orange" data-ground="orange">
+          <video class="clip" muted playsinline preload="none" width="608" height="760" poster="/media/how_go.webp" aria-label="Tiny opens his mouth and Gutsy shoots out in a flame."><source src="/media/how_go.mp4" type="video/mp4"></video>
+          <div class="field-text"><p class="lead">Then you let go.</p><p>Right on the beat it is a perfect shot.</p></div>
+        </li>
+        <li class="field on-cream" data-ground="cream">
+          <video class="clip" muted playsinline preload="none" width="608" height="760" poster="/media/how_burst.webp" aria-label="In mid-air Gutsy bursts out of his red body and jumps higher in the next one."><source src="/media/how_burst.mp4" type="video/mp4"></video>
+          <div class="field-text"><p class="lead">Then you burst out of yourself.</p><p>He wears up to seven bodies. Every one he drops is another jump.</p></div>
+        </li>
+        <li class="field on-pink" data-ground="pink">
+          <video class="clip" muted playsinline preload="none" width="608" height="760" poster="/media/how_lick.webp" aria-label="Gutsy's long tongue grabs Kevin in the street, and Kevin swells up."><source src="/media/how_lick.mp4" type="video/mp4"></video>
+          <div class="field-text"><p class="lead">Then you lick the next one.</p><p>His tongue fetches bugs to eat, and the next human to fly out of.</p></div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="sky" id="sky" data-ground="teal" aria-labelledby="sky-title">
+      <div class="sky-say">
+        <h2 id="sky-title" data-in>The sky has&nbsp;a&nbsp;lid</h2>
+        <p class="lead" data-in>Fly high enough and the street is gone. First come the clouds. Then a glass lid that somebody has screwed onto the world. Behind it is space, with washing machines in orbit.</p>
+      </div>
+      <figure class="print print-1" data-in>
+        <img src="/art/sky_clouds.webp" width="720" height="960" loading="lazy" alt="Gutsy flies past a pink cloud with one sleepy eye.">
+        <figcaption>The clouds are softer than they look. Ruder, too.</figcaption>
+      </figure>
+      <figure class="print print-2" data-in>
+        <img src="/art/sky_lid.webp" width="720" height="960" loading="lazy" alt="Gutsy crashes up through a glass lid, and pieces fly.">
+        <figcaption>The lid keeps the filth out. Or in. S.C.R.U.B. is not sure.</figcaption>
+      </figure>
+      <figure class="print print-3" data-in>
+        <img src="/art/sky_moon.webp" width="720" height="960" loading="lazy" alt="The Moon has lost his nightcap and screams with both arms in the air.">
+        <figcaption>The Man in the Moon. Nobody ever visits.</figcaption>
+      </figure>
+      <img class="washer tumble" src="/art/washer.webp" width="859" height="711" loading="lazy" alt="A cross yellow washing machine with sponges for solar panels drifts past.">
+    </section>
+
+    <section class="road" id="road" data-ground="night" aria-labelledby="road-title">
+      <h2 id="road-title" data-in>Five walls, then a&nbsp;hug</h2>
+      <div class="board" data-in>
+        <details class="row mood-teal" name="road" open>
+          <summary><h3 class="row-name">The Splash Guard</h3><span class="row-place">Sudsville</span><span class="row-far">1,000 m</span><span class="row-mood">Soapy</span></summary>
+          <div class="row-more"><div><p class="lead">He just wants you to be clean. His shower floods half the street.</p><p>Sudsville is a lovely, clean neighbourhood. For now.</p></div><img src="/art/wall_1.webp" width="1170" height="720" loading="lazy" alt="A teal shower wall blows a wave of soapy water over Gutsy, who sits in a ball of bubbles."></div>
+        </details>
+        <details class="row mood-orange" name="road">
+          <summary><h3 class="row-name">The Squeaky Gate</h3><span class="row-place">Grime Square</span><span class="row-far">3,000 m</span><span class="row-mood">Locked</span></summary>
+          <div class="row-more"><div><p class="lead">Two hundred brushes and a grudge. He throws the brushes.</p><p>Grime Square is open all night. Washed never.</p></div><img src="/art/wall_2.webp" width="1170" height="720" loading="lazy" alt="A wooden gate with a padlock on its nose shouts at Gutsy."></div>
+        </details>
+        <details class="row mood-ice" name="road">
+          <summary><h3 class="row-name">The Salt Shaker</h3><span class="row-place">The Salt Flats</span><span class="row-far">6,000 m</span><span class="row-mood">Salty</span></summary>
+          <div class="row-more"><div><p class="lead">Bad news for slugs. The salt comes down by the pile.</p><p>The signs at the Salt Flats say: slugs, turn back.</p></div><img src="/art/wall_3.webp" width="1170" height="720" loading="lazy" alt="A giant salt shaker with thick eyebrows roars while lumps of salt fall."></div>
+        </details>
+        <details class="row mood-yellow" name="road">
+          <summary><h3 class="row-name">The Airlock</h3><span class="row-place">The Gutterlands</span><span class="row-far">10,000 m</span><span class="row-mood">Sealed</span></summary>
+          <div class="row-more"><div><p class="lead">Nothing gets out. Something gets in. He only has to breathe.</p><p>The Gutterlands. Home, sticky home.</p></div><img src="/art/wall_4.webp" width="1170" height="720" loading="lazy" alt="A yellow and black airlock with a round steel face is dizzy, his tongue hanging out."></div>
+        </details>
+        <details class="row mood-red" name="road">
+          <summary><h3 class="row-name">The Final Rinse</h3><span class="row-place">The&nbsp;Vault</span><span class="row-far">15,000 m</span><span class="row-mood">Armed</span></summary>
+          <div class="row-more"><div><p class="lead">Dr. Hy Gene, now with arms. He has not touched another person since 1987.</p><p>The&nbsp;Vault. Please wipe your feet.</p></div><img src="/art/wall_5.webp" width="1170" height="720" loading="lazy" alt="A man with a moustache sits inside a giant spray bottle with robot arms and a sponge."></div>
+        </details>
+        <details class="row mood-lime" name="road">
+          <summary><h3 class="row-name">Momma</h3><span class="row-place">Behind that one</span><span class="row-far">15,001 m</span><span class="row-mood">In a jar</span></summary>
+          <div class="row-more"><div><p class="lead">World's best hugger. Currently in a jar.</p><p>She is why he keeps getting up.</p></div><img class="row-momma" src="/art/momma_jar.webp" width="597" height="822" loading="lazy" alt="Momma, a large green mutant with a pearl necklace, in a glass jar."></div>
+        </details>
+      </div>
+    </section>
+
+    <section class="story" id="story" data-ground="cream" aria-labelledby="story-title">
+      <h2 id="story-title" data-in>It starts with a&nbsp;hug</h2>
+      <div class="strip">
+        <figure data-in><img src="/art/story_1_840.webp" srcset="/art/story_1_840.webp 840w, /art/story_1_1680.webp 1680w" sizes="(max-width: 640px) 100vw, 66vw" width="1680" height="946" loading="lazy" alt="Gutsy in a glass jar presses his hands against the glass and looks at a drawing of his momma holding him."><figcaption>S.C.R.U.B. Laboratory, one minute to midnight. Specimen 44 wants one thing: a hug from his momma.</figcaption></figure>
+        <figure data-in><img src="/art/story_2_840.webp" srcset="/art/story_2_840.webp 840w, /art/story_2_1680.webp 1680w" sizes="(max-width: 640px) 100vw, 33vw" width="1680" height="946" loading="lazy" alt="Dr. Hy Gene drives a van away with Momma in a jar in the back."><figcaption>But Dr. Hy Gene hates germs. And he hates hugs. So Momma went to the&nbsp;Vault, fifteen kilometres away.</figcaption></figure>
+        <figure data-in><img src="/art/story_3_840.webp" srcset="/art/story_3_840.webp 840w, /art/story_3_1680.webp 1680w" sizes="(max-width: 640px) 100vw, 33vw" width="1680" height="946" loading="lazy" alt="Kevin the intern, with orange hair and headphones, feeds the fish at night."><figcaption>Kevin the intern was only there to feed the fish.</figcaption></figure>
+        <figure data-in><img src="/art/story_4_840.webp" srcset="/art/story_4_840.webp 840w, /art/story_4_1680.webp 1680w" sizes="(max-width: 640px) 100vw, 50vw" width="1680" height="946" loading="lazy" alt="Kevin's cheeks are full and a green tail hangs out of his mouth."><figcaption>Gutsy went in for a practice hug.</figcaption></figure>
+        <figure data-in><img src="/art/story_5_840.webp" srcset="/art/story_5_840.webp 840w, /art/story_5_1680.webp 1680w" sizes="(max-width: 640px) 100vw, 50vw" width="1680" height="946" loading="lazy" alt="Kevin's belly glows green, with Gutsy's shape inside, and everything in the laboratory flies about."><figcaption>Kevin's tummy did not agree.</figcaption></figure>
+      </div>
+      <p class="lead story-end" data-in>What happened next fills twelve more comics. You find them along the road.</p>
+    </section>
+
+    <section class="questions" id="questions" data-ground="sky" aria-labelledby="questions-title">
+      <h2 id="questions-title" data-in>Fair questions</h2>
+      <div class="drawer" data-in>
+        <details class="card" name="questions" open>
+          <summary><h3 class="card-ask">When can I play it?</h3></summary>
+          <p>When it is ready. The game is being finished and tested right now. It comes to Android first, on Google Play, and to iPhone after that. There is no date yet. When there is one, it will stand here.</p>
+        </details>
+        <details class="card" name="questions">
+          <summary><h3 class="card-ask">What will it cost?</h3></summary>
+          <p>Nothing. There is a video ad between some of the runs, never during one. You can buy two things if you like: one takes those ads away for good, the other doubles the DNA you collect. The whole game works without them.</p>
+        </details>
+        <details class="card" name="questions">
+          <summary><h3 class="card-ask">How disgusting is it?</h3></summary>
+          <p>Cartoon disgusting. There is slime, there is burping, and there is a great deal of bursting. Nobody is hurt: everyone he flies out of lies there smiling, with a thumb up.</p>
+        </details>
+        <details class="card" name="questions">
+          <summary><h3 class="card-ask">Will it run on my phone?</h3></summary>
+          <p>It is made for phones with Android 7 or newer. You hold the phone sideways and play with two thumbs. You do not need the internet to play.</p>
+        </details>
+        <details class="card" name="questions">
+          <summary><h3 class="card-ask">Is it for children?</h3></summary>
+          <p>It is made for people of 13 and older. It has ads, two things to buy, and a lot of burps.</p>
+        </details>
+        <details class="card" name="questions">
+          <summary><h3 class="card-ask">What about my data?</h3></summary>
+          <p>There is no account and nothing to sign up for. Your progress stays on your phone. The ads come from Google, which uses some data about your device to show them. The <a href="/privacy/">privacy policy</a> says exactly what.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="end" data-ground="pink">
+    <div class="end-top">
+      <p>Burst Out! is made by Plume &amp; Throttle. Write to us about the game, this page, or your worst burp.</p>
+      <a class="link" href="#top">Back to the top</a>
+    </div>
+    <div class="end-momma">
+      <img class="hug" src="/art/momma_hug.webp" width="706" height="658" loading="lazy" alt="Momma and Gutsy hug.">
+      <img class="jar" src="/art/momma_jar.webp" width="597" height="822" loading="lazy" alt="">
+    </div>
+    <h2 class="mail"><a href="mailto:plumeandthrottle@gmail.com">plumeandthrottle<wbr>@gmail.com</a></h2>
+    <div class="end-foot">
+      <p>© 2026 Plume &amp; Throttle</p>
+      <ul>
+        <li><a href="/privacy/">Privacy</a></li>
+        <li><a href="/terms/">Terms</a></li>
+        <li><a href="https://puff-site-chi.vercel.app/">Our other game: Puff</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
