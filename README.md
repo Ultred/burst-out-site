@@ -24,7 +24,7 @@ Then open [127.0.0.1:8137](http://127.0.0.1:8137/). The server sends the same he
 | --- | --- |
 | `public/index.html` | the page and all its words |
 | `public/css/site.css` | the look: one flat colour per chapter |
-| `public/js/site.js` | the way to Momma in the bar, what appears when, the trailer and the clips |
+| `public/js/site.js` | the way to Momma in the bar, what appears when, the trailer, the clips, and one thing that nobody has announced |
 | `public/js/flight.js` | the rules of a shot, without any drawing |
 | `public/js/cannon.js` | draws the nine cannons and listens to fingers, mice and keys |
 | `public/privacy/`, `public/terms/` | the small print |

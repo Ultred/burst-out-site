@@ -1145,6 +1145,117 @@ html:not(.js) .verdict {
 .still .part,
 .still .washer { animation-play-state: paused; }
 
+/* Full throttle. Nothing on the page says that it is there. */
+
+.throttle {
+  display: inline-block;
+  padding: 10px 0;
+  border: 0;
+  background: none;
+  transform-origin: 0 50%;
+  transition: transform 260ms var(--out);
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  user-select: none;
+  touch-action: manipulation;
+}
+
+.throttle:active {
+  transform: scale(1.6) rotate(-5deg);
+  transition: transform 1100ms cubic-bezier(0.3, 0, 0.7, 1);
+}
+
+.full {
+  position: fixed;
+  z-index: 30;
+  inset: 0;
+  display: grid;
+  align-items: center;
+  overflow: clip;
+  pointer-events: none;
+}
+
+.full-lane {
+  width: 116vw;
+  margin-left: -8vw;
+  transform: rotate(-6deg);
+}
+
+/* The banner is longer than the screen, so that he is far away when it stops. What it says stands still while it runs past. */
+.full-run {
+  position: relative;
+  width: 196vw;
+  animation: full-run 5.6s both;
+}
+
+.full-band {
+  overflow: clip;
+  background: var(--plum);
+  color: var(--cream);
+}
+
+.full-say {
+  width: 116vw;
+  padding: clamp(28px, 4vw, 72px) 12vw clamp(24px, 3.2vw, 56px);
+  animation: full-say 5.6s both;
+}
+
+.full-words {
+  font: 400 clamp(2.6rem, 6.1vw, 9rem) / 1 "Titan One", "Arial Black", sans-serif;
+  letter-spacing: -0.015em;
+  white-space: nowrap;
+}
+
+.full-words span {
+  display: inline-block;
+}
+
+.full-who {
+  margin-top: 0.35em;
+  color: var(--lime);
+  font-size: var(--list);
+  font-weight: 600;
+  line-height: 1.1;
+}
+
+.full-him {
+  position: absolute;
+  bottom: 34%;
+  left: calc(100% - 24vw);
+  width: 58vw;
+  max-width: none;
+}
+
+.full.calm { animation: full-calm 5s both; }
+.full.calm .full-run,
+.full.calm .full-say { animation: none; }
+
+@keyframes full-run {
+  0% { transform: translateX(-226vw); animation-timing-function: cubic-bezier(0.35, 0.1, 0.75, 0.6); }
+  25% { transform: none; }
+  82% { transform: none; animation-timing-function: cubic-bezier(0.5, 0, 0.8, 0.5); }
+  100% { transform: translateX(126vw); }
+}
+
+@keyframes full-say {
+  0% { transform: translateX(226vw); animation-timing-function: cubic-bezier(0.35, 0.1, 0.75, 0.6); }
+  25% { transform: none; }
+  82% { transform: none; animation-timing-function: cubic-bezier(0.5, 0, 0.8, 0.5); }
+  100% { transform: translateX(-126vw); }
+}
+
+@keyframes full-calm {
+  0%, 100% { opacity: 0; }
+  8%, 90% { opacity: 1; }
+}
+
+@media (max-width: 640px) {
+  .full-words { font-size: 12.3vw; }
+  .full-words span { display: block; }
+  .full-words span + span { padding-left: 0.44em; }
+  .full-him { bottom: 40%; left: calc(100% - 40vw); width: 100vw; }
+}
+
 .js [data-in] {
   opacity: 0;
   transform: translateY(28px);

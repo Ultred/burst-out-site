@@ -79,6 +79,8 @@
     play("beat");
   });
 
+  addEventListener("throttle", () => play("launch_big"));
+
   /* What is going on: ready, hop (into the mouth), fill, fly, rest */
 
   const FOOT = 74;

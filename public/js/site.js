@@ -144,6 +144,39 @@
     });
   });
 
+  /* Whoever leans on the word in the last line lets go of more than a word */
+
+  const word = one(".throttle");
+  function fullThrottle() {
+    if (one(".full")) return;
+    const show = document.createElement("div");
+    show.className = isStill() ? "full calm" : "full";
+    show.setAttribute("role", "status");
+    show.innerHTML = `
+      <div class="full-lane"><div class="full-run">
+        <div class="full-band"><div class="full-say">
+          <p class="full-words"><span>“Watch me go</span> <span>full throttle”</span></p>
+          <p class="full-who">Claude</p>
+        </div></div>
+        <img class="full-him" src="/art/wide_baby.webp" width="1824" height="816" alt="">
+      </div></div>`;
+    show.addEventListener("animationend", (e) => {
+      if (e.target === show || e.target.matches(".full-run")) show.remove();
+    });
+    // The cannons have the sounds, and they know whether anybody wants to hear them.
+    show.querySelector("img").decode().catch(() => {}).then(() => {
+      document.body.append(show);
+      dispatchEvent(new Event("throttle"));
+    });
+  }
+  word.addEventListener("pointerup", (e) => {
+    if (e.button === 0) fullThrottle();
+  });
+  word.addEventListener("contextmenu", (e) => e.preventDefault());
+  word.addEventListener("click", (e) => {
+    if (e.detail === 0) fullThrottle();
+  });
+
   setStill(quiet.matches);
   look();
 })();
